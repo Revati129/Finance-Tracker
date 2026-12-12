@@ -1,0 +1,40 @@
+# ==========================
+# Frontend (React/Vite)
+# ==========================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.eslintcache
+frontend/.env
+frontend/.env.*
+
+# ==========================
+# Backend (Spring Boot)
+# ==========================
+backend/target/
+backend/!.mvn/wrapper/maven-wrapper.jar
+backend/!**/src/main/**/target/
+backend/!**/src/test/**/target/
+
+### Security / Sensitive Files
+backend/src/main/resources/firebase-service-account.json
+backend/firebase-service-account.json
+firebase-service-account.json
+
+### IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### VS Code
+.vscode/
+
+### Mac OS
+.DS_Store
+
+### Build system
+backend/mvnw
+backend/mvnw.cmd
+backend/.mvn/
